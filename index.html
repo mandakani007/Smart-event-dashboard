@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Event Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Smart Event Dashboard</h1>
+            <p class="subtitle">Create and manage your events</p>
+        </header>
+
+        <main>
+            <!-- Event Creation Form -->
+            <section class="form-section">
+                <h2>Create New Event</h2>
+                <form id="eventForm">
+                    <div class="form-group">
+                        <label for="eventName">Event Name:</label>
+                        <input 
+                            type="text" 
+                            id="eventName" 
+                            placeholder="Enter event name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventDate">Date:</label>
+                        <input 
+                            type="date" 
+                            id="eventDate"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventTime">Time:</label>
+                        <input 
+                            type="time" 
+                            id="eventTime"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventLocation">Location:</label>
+                        <input 
+                            type="text" 
+                            id="eventLocation" 
+                            placeholder="Enter location"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventDescription">Description:</label>
+                        <textarea 
+                            id="eventDescription" 
+                            placeholder="Enter event description"
+                            rows="3"
+                        ></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventCategory">Category:</label>
+                        <select id="eventCategory" required>
+                            <option value="">Select a category</option>
+                            <option value="work">Work</option>
+                            <option value="personal">Personal</option>
+                            <option value="social">Social</option>
+                            <option value="sports">Sports</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Create Event</button>
+                </form>
+            </section>
+
+            <!-- Filter Section -->
+            <section class="filter-section">
+                <h3>Filter Events</h3>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="work">Work</button>
+                    <button class="filter-btn" data-filter="personal">Personal</button>
+                    <button class="filter-btn" data-filter="social">Social</button>
+                    <button class="filter-btn" data-filter="sports">Sports</button>
+                </div>
+            </section>
+
+            <!-- Events Display Section -->
+            <section class="events-section">
+                <h2>Events <span id="eventCount" class="event-counter">(0)</span></h2>
+                <div id="eventsContainer" class="events-container">
+                    <p class="empty-message">No events created yet</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Smart Event Dashboard | Web Dev II Lab Assignment</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
